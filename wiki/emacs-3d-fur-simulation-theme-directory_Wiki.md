@@ -1,6 +1,6 @@
 # SigmaOS-emacs-3d-fur-simulation-theme-directory Component Wiki
 
-Emacs 3D fur simulation theme directory
+Emacs 3D fur simulation theme directory — asset-registry scaffold; theme content implementation pending
 
 ## Component contract
 
