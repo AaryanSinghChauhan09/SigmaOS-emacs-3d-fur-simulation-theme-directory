@@ -4,7 +4,7 @@ Emacs 3D fur simulation theme directory
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-emacs-3d-fur-simulation-theme-directory`
 - **Maturity:** Implemented
 - **Language:** rust
 
